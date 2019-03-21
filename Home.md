@@ -13,7 +13,7 @@ This table is a breakdown of what was covered in lectures (supposedly), and the 
 | Week 5 | Midsem Prep |
 | Week 6 | Testing and Debugging |
 | Week 7 | Modules, Files, IO |
-| MST Here :D | |
+| Midsem Break Here :D | Go home and chill. |
 | Week 8 | Advanced Functions, Iterators and IterTools |
 | Week 9 | Recursion |
 | Week 10 | URLs, The Internet, The Web, Algorithms |
