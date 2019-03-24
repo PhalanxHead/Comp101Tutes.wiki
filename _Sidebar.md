@@ -1,6 +1,6 @@
 This will be the sidebar!
 
-[Home]()
+[Home](https://github.com/PhalanxHead/Comp101Tutes/wiki)
 
 Handouts:
 - [[Week 2|Week_2]]
