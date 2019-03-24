@@ -2,4 +2,5 @@ This will be the sidebar!
 
 [Home]()
 
-[[Week 2|Week_2]]
+Handouts:
+- [[Week 2|Week_2]]
