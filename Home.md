@@ -7,7 +7,7 @@ This table is a breakdown of what was covered in lectures (supposedly), and the 
 
 | Week | Topics |
 | ---  | ---    | 
-| [[Week 2|Week_2]] | Types, Literals, Variables, Conditionals/Flow Control, Comments |
+| [Week 2](Week_2) | Types, Literals, Variables, Conditionals/Flow Control, Comments |
 | Week 3 | Functions, Methods, a note on Classes |
 | Week 4 | Iteration, Tuples, Lists, Dictionaries |
 | Week 5 | Midsem Prep |
