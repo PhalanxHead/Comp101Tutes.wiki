@@ -146,6 +146,8 @@ I guess the correct distinction would be: `variables` "hold" a value, whereas `l
 
 Not a lot to say on variables. As mentioned, they hold variables, which usually have a type (don't we all? :p ). Python assigns that type instead of you.
 
+Python is what's called an "interpreted" language, which means it reads the script line-by-line from top-to-bottom, for the most part, and translates the program into machine code at the end of each line. This makes it interactive, but it means you can't reference (or check) something before you've given it a value, python will complain.
+
 Variables can be reassigned, they're not constant. Some variable control:
 
  ```python
