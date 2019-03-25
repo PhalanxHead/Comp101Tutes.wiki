@@ -49,38 +49,44 @@ For most humans, it's impossible to remember every part of a project, especially
 
 **Write documentation like the person who's reading your code is very angry, somewhat murderous, and knows where you live.**
 
-A lot of different dev houses have different commenting styles and guides. This is my basic guide:
+A lot of different dev houses have different commenting styles and guides. 
+This is my basic guide, an alternate guide is available Here: https://realpython.com/documenting-python-code/#docstrings-background
+
+Use Docstrings for long comments and proper function documentation. Use # Comments for short one-liners. 
 
 ### Script Header
 
 This goes at the top of every script file.
 
 ```python
-###########################################################
-# Author:
-# StudentID:
-# Date:
-# Script Name:
-# Purpose:		A couple of lines is appropriate here,
-#				Including how to run the script
-###########################################################
+"""*****************************************************
+* Author:
+* StudentID:
+* Date:
+* Script Name:
+* Purpose:		A couple of lines is appropriate here,
+*				Including how to run the script
+********************************************************
+"""
 ```
 
 ### Function Header
 
-This goes on top of every function.
+This goes under the definition of every function
 
 ```python
-#####
-# What does the function do?
-# --------
-# Parameters:
-#	- Param 1: Type - What is it?
-#	- Param 2: Type - What is it?
-# --------
-# Return:
-#	- Type: What is it?
 def function(Param1, Param2):
+    """*****
+    * What does the function do?
+    * --------
+    * Parameters:
+    *	- Param 1: Type - What is it?
+    *	- Param 2: Type - What is it?
+    * --------
+    * Return:
+    *	- Type: What is it?
+    """
+    
     # Code Here
 ```
 
