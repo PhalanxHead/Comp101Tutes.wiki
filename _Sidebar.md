@@ -4,3 +4,4 @@ This will be the sidebar!
 
 Handouts:
 - [[Week 2|Week_2]]
+- [[Week 3|Week_3]]
