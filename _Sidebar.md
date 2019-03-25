@@ -5,3 +5,13 @@ This will be the sidebar!
 Handouts:
 - [[Week 2|Week_2]]
 - [[Week 3|Week_3]]
+- [[Week 4|Week_4]]
+- [[Week 5|Week_5]]
+- [[Week 6|Week_6]]
+- [[Week 7|Week_7]]
+- [[Week 8|Week_8]]
+- [[Week 9|Week_9]]
+- [[Week 10|Week_10]]
+- [[Week 11|Week_11]]
+- [[Week 12|Week_12]]
+
