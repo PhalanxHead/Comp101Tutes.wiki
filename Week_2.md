@@ -99,6 +99,10 @@ for i in range(0,10):
 
 `# What does it do? Why?`
 
+### Documentation
+
+In a line: What does each thing do and how do I use it? Doesn't have to be in-code, external documentation is also important.
+
 ## Types
 
 Python is what's known as a "weakly-typed" language, which in practical terms, means Python does all the work in deciding what "type" a given variable is, and thus, how to store it in memory. Other languages in this class include JavaScript and Haskell.
