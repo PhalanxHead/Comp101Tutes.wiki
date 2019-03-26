@@ -1,8 +1,8 @@
-This will be the sidebar!
+## Contents:
 
 [Home](https://github.com/PhalanxHead/Comp101Tutes/wiki)
 
-Handouts:
+### Handouts:
 - [[Week 2|Week_2]]
 - [[Week 3|Week_3]]
 - [[Week 4|Week_4]]
