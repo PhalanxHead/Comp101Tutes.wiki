@@ -1,6 +1,6 @@
 # Week 7 Handout
 
-##Returning Early
+## Returning Early
 
 The basic idea is that we minimise the number of compute cycles it takes to get some value from a function. This can be a double edged blade, and as always, good commenting will help either describe what is - or is supposed to be - happening.
 
